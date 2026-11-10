@@ -17,15 +17,15 @@
 | 3     | +2                | Stat Increase, Subclass | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
 | 4     | +2                | Cloak and Dagger        | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
 | 5     | +3                |                         | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
-| 6     | +3                | Subclass Ability        | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
+| 6     | +3                | Subclass Feature        | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Stat Increase           | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
 | 8     | +3                |                         | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
 | 9     | +4                | Extra Action            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
-| 10    | +4                | Subclass Ability        | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
+| 10    | +4                | Subclass Feature        | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
 | 11    | +4                | Stat Increase           | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
 | 12    | +4                |                         | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
 | 13    | +5                |                         | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
-| 14    | +5                | Subclass Ability        | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
+| 14    | +5                | Subclass Feature        | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
 | 15    | +5                | Stat Increase           | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
 | 16    | +5                |                         | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
 
@@ -50,6 +50,8 @@ You gain this feature again at Assassin levels 7, 11 and 15.
 ## Level 3: Assassin Subclass
 
 You gain an Assassin subclass of your choice. A subclass is a specialization that grants you features at certain Assassin levels. For the rest of your career, you gain each of your subclass’s features that are of your Assassin level or lower.
+
+Mageslayer, 
 
 ## Level 4: Cloak and Dagger
 

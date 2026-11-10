@@ -1,4 +1,4 @@
-**Classes:** [[Knave]], [[Sorcerer]], [[Swashbuckler]], [[Witch]]
+**Classes:** [[Sorcerer]], [[Swashbuckler]], [[Witch]]
 
 | Level    | Casting Time          | Stats         | Range               |
 | -------- | --------------------- | ------------- | ------------------- |

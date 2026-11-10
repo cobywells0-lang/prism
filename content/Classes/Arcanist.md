@@ -23,27 +23,20 @@ An Arcanist is a problem solver, first and foremost. They utilise precisely stru
 | 3     | +2                | Stat Increase, Subclass | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
 | 4     | +2                | Mould Anima             | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
 | 5     | +3                | Enhanced Flow           | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
-| 6     | +3                | Subclass Ability        | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
+| 6     | +3                | Subclass Feature        | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Stat Increase           | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
 | 8     | +3                |                         | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
 | 9     | +4                | Extra Action            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
-| 10    | +4                | Subclass Ability        | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
+| 10    | +4                | Subclass Feature        | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
 | 11    | +4                | Stat Increase           | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
 | 12    | +4                |                         | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
 | 13    | +5                |                         | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
-| 14    | +5                | Subclass Ability        | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
+| 14    | +5                | Subclass Feature        | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
 | 15    | +5                | Stat Increase           | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
 | 16    | +5                |                         | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
 
 
-
-## Level 1: Flexible Mind
-
-As an Activity you study new arcane techniques. Choose one Arcanist Talent you know of Level 1 or lower. You replace that Talent with another of the same level that you are eligible to learn.
-
-The maximum level of Talents you can replace increases at Arcanist levels 7 (Level 2), 11 (Level 3) and 15 (Level 4).
-
-## Level 2: Arcane Flow
+## Level 1: Arcane Flow
 
 When you cast a Magic Talent, the next Magic Talent or Technique you cast before the start of your next turn is Empowered.
 
@@ -51,7 +44,17 @@ When you cast an Empowered Talent or Technique, you can choose one of the follow
 
 **Dash.** You move up to half your Speed before or after casting. This movement does not trigger Reactions.
 
-**Reach.** If the Range of the Talent is greater than 10 feet, the Range increases by a number of feet equal to 5 times the sum of your Agility and Intelligence bonuses. Otherwise, the Range increases to 15 feet.
+**Reach.** If the range of the Talent is 15 feet or greater, it increases by a number of feet equal to 5 times your Arcanist level. If the range is greater than Self, but less than 15 feet, the Range increases to 15 feet.
+
+## Level 2: Mould Anima
+
+As an Action you can shape strands of magic directly, producing a temporary, translucent object. You create one Tiny item of your choice in a free hand. It is entirely solid and chemically inert, but the colour and transparency can vary however you choose. Regardless of its appearance it is visible and obviously magical and temporary. 
+
+If the function of the item depends upon a specific design (such as a key), you must be able to see that design when you make this item (by seeing a physical copy of the key, or having access to blueprints, for example).
+
+An item made in this way has a number of Hit Points equal to twice your Arcanist level, has an AC equal to 10 plus your Arcanist level and Intelligence bonus, and is Immune to Vitalic and Psychic damage. If it falls to zero Hit Points, it is destroyed. It also disappears if you use this ability again to make a new item. 
+
+You can use this feature twice, and regain all expended uses when you finish a Long Rest. You gain additional uses when you reach Arcanist levels 7 (3 total) and 12 (4 total).
 
 ## Level 2: Swiftness
 
@@ -63,17 +66,17 @@ Increase one of your two lowest stats by +1 (if multiple stats are tied for seco
 
 You gain this feature again at Arcanist levels 7, 11 and 15.
 
+Warper, Abjurer, Bladeweaver
+
 ## Level 3: Arcanist Subclass
 
 You gain an Arcanist subclass of your choice. A subclass is a specialization that grants you features at certain Arcanist levels. For the rest of your career, you gain each of your subclass’s features that are of your Arcanist level or lower.
 
-## Level 4: Mould Anima
+## Level 4: Flexible Mind
 
-As an Action you can shape strands of magic directly, producing a temporary, translucent object. You create one Tiny item of your choice in a free hand. It is entirely solid and chemically inert, but the colour and transparency can vary however you choose. Regardless of its appearance it is visible, and obviously magical and temporary. 
+As an Activity you study new arcane techniques. Choose one Arcanist Talent you know of Level 1 or lower. You replace that Talent with another of the same level that you are eligible to learn.
 
-If the function of the item depends upon a specific design (such as a key), you must be able to see that design when you make this item (by seeing a physical copy of the key, or having access to blueprints, for example).
-
-An item made in this way has a number of Hit Points equal to your Ability modifier, and AC equal to 10 plus your Arcanist level and Intelligence bonus. If it falls to zero Hit Points, it is destroyed. It also disappears if you use this ability again to make a new item.
+The maximum level of Talents you can replace increases at Arcanist levels 7 (Level 2), 11 (Level 3) and 15 (Level 4).
 
 ## Level 5: Enhanced Flow
 

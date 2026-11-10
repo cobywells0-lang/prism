@@ -19,12 +19,12 @@
 | 5     | +3                |                         | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
 | 6     | +3                |                         | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Stat Increase           | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
-| 8     | +3                | Subclass Ability        | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
+| 8     | +3                | Subclass Feature        | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
 | 9     | +4                | Extra Action            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
 | 10    | +4                |                         | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
 | 11    | +4                | Stat Increase           | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
 | 12    | +4                |                         | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
-| 13    | +5                | Subclass Ability        | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
+| 13    | +5                | Subclass Feature        | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
 | 14    | +5                |                         | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
 | 15    | +5                | Stat Increase           | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
 | 16    | +5                |                         | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
@@ -49,6 +49,7 @@ You gain this ability again at Magus levels 7, 11 and 15.
 
 You gain a Magus subclass of your choice. A subclass is a specialization that grants you features at certain Magus levels. For the rest of your career, you gain each of your subclass’s features that are of your Magus level or lower.
 
+Cursed?
 ## Level 4:
 
 ## Level 5:
