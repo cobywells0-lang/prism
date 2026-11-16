@@ -25,7 +25,7 @@
 | 11    | +4                | Stat Increase                   | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
 | 12    | +4                | Stamina Wellspring              | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
 | 13    | +5                | Subclass Feature                | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
-| 14    | +5                | Technique Mastery               | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
+| 14    | +5                | Drill Mastery                   | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
 | 15    | +5                | Stat Increase                   | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
 | 16    | +5                | Subclass Feature                | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
 ## Level 1: Battle Stamina
@@ -80,6 +80,6 @@ You become more fluid and decisive in combat. You can take four Actions on your 
 
 Whenever you roll Initiative, you regain one expended use of Battle Stamina.
 
-## Level 14: Technique Mastery
+## Level 14: Drill Mastery
 
-When you cast a Battle Drill, you can deal an additional 3d8 Vitalic damage to one creature you hit with an attack roll, or an additional 2d6 Vitalic damage to each creature that failed a saving throw you forced.
+When you cast a Battle Drill without expending a Stamina point, you can deal an additional 3d8 Vitalic damage to one creature you hit with an attack roll, or an additional 2d6 Vitalic damage to each creature that failed a saving throw you forced.

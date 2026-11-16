@@ -1,4 +1,4 @@
-**Prerequisites:** Tool: [[Healing Kit]]
+**Tool:** [[Healing Kit]]
 
 **Improved Healing.** When you cast a Talent that heals one or more creatures, each target regains additional Hit Points equal to your Proficiency bonus.
 

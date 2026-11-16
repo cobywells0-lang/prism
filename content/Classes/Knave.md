@@ -48,7 +48,10 @@ You gain this ability again at Knave levels 7, 11 and 15.
 
 You gain a Knave subclass of your choice. A subclass is a specialization that grants you features at certain Knave levels. For the rest of your career, you gain each of your subclass’s features that are of your Knave level or lower.
 
-Bandit, Surgeon, Seducer, Gambler
+| Knave Subclasses |
+| ---------------- |
+| [[Highwayman]]   |
+
 ## Level 4:
 
 ## Level 5:

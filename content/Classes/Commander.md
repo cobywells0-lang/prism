@@ -23,11 +23,11 @@
 | 9     | +4                | Extra Action            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
 | 10    | +4                | Subclass Feature        | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
 | 11    | +4                | Stat Increase           | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
-| 12    | +4                |                         | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
-| 13    | +5                | Subclass Feature        | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
-| 14    | +5                |                         | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
+| 12    | +4                | Expanded Borders        | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
+| 13    | +5                |                         | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
+| 14    | +5                | Subclass Feature        | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
 | 15    | +5                | Stat Increase           | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
-| 16    | +5                | Subclass Feature        | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
+| 16    | +5                |                         | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
 
 ## Level 1: Commanding Presence
 
@@ -61,14 +61,27 @@ When you use your Commanding Presence feature, you can choose to gain one of the
 
 Once you use this feature you cannot use it again until you finish a Long Rest. You can expend an Exertion Die to regain an expended use (no action required).
 
-## Level 6:
+## Level 5: Situational Awareness
+
+As an Action you can assess a creature's strengths, weaknesses, or motivations. Choose one creature you can see within 60 feet of you. You learn one of the following options of your choice:
+
+**Strengths.** You learn if the target has any Damage Reductions, Resistances, or Immunities, and what they are.
+
+**Weaknesses.** You learn if the target has any Vulnerabilities and what they are. You also learn which of its Stats are lower than your Proficiency bonus, if any.
+
+**Motivations.** You learn one Ideal the target holds in High Regard.
+
+Once you use this feature to assess a creature, you cannot assess that creature again until you finish a Long Rest.
+
+## Level 8:
 
 ## Level 9: Extra Action
 
 You become more fluid and decisive in combat. You can take four Actions on your turn, instead of three. 
+## Level 12: Expanded Borders
 
-## Level 10:
+The area of your Uniting Banner increases to a 30-foot Sphere Emanation.
 
 ## Level 13:
 
-## Level 14:
+## Level 16:

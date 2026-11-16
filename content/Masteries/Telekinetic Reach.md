@@ -1,4 +1,4 @@
-**Prerequisites:** Species: [[Naga]]
+**Species:** [[Naga]]
 
 Your telekinetic control over your environment is much more refined. You gain the following benefits:
 

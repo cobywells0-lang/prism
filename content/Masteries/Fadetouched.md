@@ -1,4 +1,4 @@
-**Prerequisites:** Ability: [[Fadewalk]]
+**Ability:** [[Fadewalk]]
 
 You have grown familiar with the nonsensical geography of the Fade through your many visits. You gain the following benefits:
 

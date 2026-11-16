@@ -1,4 +1,4 @@
-**Prerequisites:** Talent: [[Parry]], [[Riposte]]
+**Talent:** [[Parry]], [[Riposte]]
 
 You fight elegantly and patiently, understanding that the best offense is a good defence. You gain the following benefits:
 

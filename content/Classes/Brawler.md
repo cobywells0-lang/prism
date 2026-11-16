@@ -67,6 +67,11 @@ You gain a Brawler subclass of your choice. A subclass is a specialization that 
 
 Berzerker, Wrestler, Monk
 
+| Brawler Subclasses |
+| ------------------ |
+| [[Element Weaver]] |
+
+
 ## Level 4: Adaptive Guard
 
 As an Action you can raise your guard against incoming attacks. You gain a bonus to your Armour Class equal to the number of Enemies within 5 feet of you. This bonus lasts until the start of your next turn.

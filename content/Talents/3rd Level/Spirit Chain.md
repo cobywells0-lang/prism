@@ -1,4 +1,4 @@
-**Classes:** [[Arcanist]], [[Commander]], [[Knave]], [[Magus]], [[Sorcerer]], [[Witch]], [[Zealot]]
+**Classes:** [[Commander]], [[Magus]], [[Sorcerer]], [[Witch]], [[Zealot]]
 
 | Level    | Casting Time          | Stats             | Range            |
 | -------- | --------------------- | ----------------- | ---------------- |
