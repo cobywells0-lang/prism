@@ -27,7 +27,7 @@ You can choose which damage type to use each time you deal it.
 
 An Talent or feature may call for Weapon damage. In this case, it deals damage of the same type as the Weapon used. If the Weapon can deal multiple types of damage, you choose which of those types to use.
 
-### Damage Reduction and Vulnerability
+### Damage Reduction, Resistance and Vulnerability
 
 Creatures may have Reduction and Vulnerability to certain damage types. Certain abilities, armours, and features may grant Reduction or impose Vulnerability.
 
@@ -35,4 +35,6 @@ Damage Reduction reduces the amount of damage you take from instances of damage 
 
 Damage Vulnerability doubles the amount of damage you take of that type.
 
-Neither Damage Reduction nor Damage Vulnerability stacks. If Damage Reduction against the same damage type is obtained from two different sources, only the greater reduction is applied.
+Damage Resistance halves the amount of damage you take of that type.
+
+Neither Damage Reduction nor Damage Vulnerability stacks. If Damage Reduction against the same damage type is obtained from two different sources, only the greater reduction is applied. Resistance and Vulnerability apply after Damage Reduction.

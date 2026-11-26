@@ -37,13 +37,7 @@ You can expend a Stamina point to regain up to a number of expended Primal Energ
 
 ## Level 1: Bestial Weapons
 
-| Level    | Cast Actions | Stats             | Range    |
-| -------- | ------------ | ----------------- | -------- |
-| 1        | 1            | Physique/Instinct | 5ft      |
-| **Uses** | **Sustain**  | **Components**    | **Area** |
-| -        | -            | Innate            | -        |
-
-You bite, claw, beat with a tail, or make some other simple animalistic attack. Make an attack roll against one creature within range. On a hit, it takes 1d8 damage. The damage type of this damage is your choice of Slashing, Piercing or Bludgeoning.
+As an Action you bite, claw, beat with a tail, or make some other simple animalistic attack. Make an attack roll against one creature within range. On a hit, it takes 1d8 damage. The damage type of this damage is your choice of Slashing, Piercing or Bludgeoning.
 
 If you expend one Primal Energy point to empower this attack, the target instead takes 2d8 damage and must make a Physique saving throw on a hit. On a failure, it suffers an effect depending on the damage type this attack deals.
 

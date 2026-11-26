@@ -8,7 +8,7 @@ There are times a player may want to get their way through social means, and for
 
 **Ideals.** Ideals are generalised beliefs and desires. Most creatures you can engage in a Social Encounter hold two Ideals in High Standing, and two in Low Standing. The ideals are as follows:
 
-Wealth, Health, Freedom, Justice, Revelry, Power, Knowledge, Charity, Community, Faith, Tradition, Honour, Beauty, Nature.
+Wealth, Health, Freedom, Justice, Revelry, Power, Knowledge, Charity, Community, Faith, Tradition, Honour, Beauty, Nature, Peace, Progress.
 
 **Social Actions.** As an Action (once per turn, if during Initiative), a player character can attempt a Persuasion, Deception or Intimidation check, choosing an Ideal to focus their argument upon. On a success, the target’s Stubbornness is reduced by 1, or by 2 if they chose an Ideal the target holds in High Standing. If an Ideal was chosen that the target holds in Low Standing, the check is automatically failed. Regardless of if the check is a success or failure, the target’s Patience is reduced by 1.
 

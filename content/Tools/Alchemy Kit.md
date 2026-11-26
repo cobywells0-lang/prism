@@ -1,0 +1,1 @@
+An Alchemy Kit is a Tool used to brew beneficial potions, oils and concoctions.

@@ -1,0 +1,1 @@
+Tools in Prism are represented as kits. The contents of a tool kit are intentionally abstract

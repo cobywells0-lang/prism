@@ -1,4 +1,4 @@
-**Classes:** [[Assassin]], [[Brawler]], [[Knave]], [[Magus]], [[Warrior]]
+**Classes:** [[Brawler]], [[Knave]], [[Magus]], [[Warrior]]
 
 | Level    | Casting Time          | Stats            | Range                      |
 | -------- | --------------------- | ---------------- | -------------------------- |

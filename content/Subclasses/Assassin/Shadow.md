@@ -9,11 +9,13 @@ When you reach an Assassin level specified in the Shadow Talents table, you ther
 | 3rd   | [[Feeding Fang]], [[Truthtell]], [[Impose Will]], [[Volley]] |
 | 5th   | [[Feather Flurry]], [[Raise Wight]]                          |
 
-### Level 3: Meld With Shadow
+### Level 3: Meld From Sight
 
-As an Action while in Darkness, you can teleport to another space you can see within 60 feet that is also in Darkness. You can use this feature four times, and regain all expended uses when you finish a Long Rest.
+You draw on the fear of your foes to cloak you. When you roll Initiative, and as a Reaction whenever you reduce an Enemy to zero Hit Points, you become [[Concealed]] until the end of your next turn. If you make an attack or area effect, you lose the condition early.
 
-### Level 6:
+### Level 6: Shadow Jumper
+
+You move inexplicably through darkness. When you become Concealed via your Meld From Sight feature, you can teleport up to 30 feet to a point you can see (no action required). You can use this feature four times, and regain all expended uses when you finish a Long Rest.
 
 ### Level 10:
 
