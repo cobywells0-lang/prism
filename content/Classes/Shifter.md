@@ -16,7 +16,7 @@
 | 2     | +2                | Natural Armour, Swiftness      | 5             | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
 | 3     | +2                | Stat Increase, Subclass        | 6             | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
 | 4     | +2                | Self Preservation              | 7             | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
-| 5     | +3                |                                | 8             | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
+| 5     | +3                | Bloodsense                     | 8             | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
 | 6     | +3                | Subclass Feature               | 8             | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Stat Increase, Bloodsense      | 9             | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
 | 8     | +3                | Elemental Armour               | 9             | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
@@ -39,7 +39,7 @@ You can expend a Stamina point to regain up to a number of expended Primal Energ
 
 As an Action you bite, claw, beat with a tail, or make some other simple animalistic attack. Make an attack roll against one creature within range. On a hit, it takes 1d8 damage. The damage type of this damage is your choice of Slashing, Piercing or Bludgeoning.
 
-If you expend one Primal Energy point to empower this attack, the target instead takes 2d8 damage and must make a Physique saving throw on a hit. On a failure, it suffers an effect depending on the damage type this attack deals.
+If you expend one Primal Energy point to Empower this attack, the target instead takes 2d8 damage and must make a Physique saving throw on a hit. On a failure, it suffers an effect depending on the damage type this attack deals.
 
 | Damage Type | Effect                                                                                                                      |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------- |
@@ -71,14 +71,15 @@ Kaiju/elemental, Lycanthrope, 
 
 Your body moves to avoid danger before you consciously recognise the threat. You can use your Instinct bonus in place of your Agility bonus when forced to make an Agility saving throw.
 
-## Level 5: 
+## Level 5: Bloodsense
 
+You easily pick up the scent of weakness. You have Advantage on Perception and Survival checks made to find Bloodied creatures, and Bloodied creatures within 30 feet of you cannot be Hidden from you.
 
 ## Level 6:
 
-## Level 7: Bloodsense
+## Level 7: 
 
-You easily pick up the scent of weakness. You have Advantage on Perception and Survival checks made to find Bloodied creatures, and Bloodied creatures within 30 feet of you cannot be Hidden from you.
+
 
 ## Level 8: Elemental Armour
 

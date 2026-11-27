@@ -16,7 +16,7 @@
 | 2     | +2                | Battlecry, Swiftness          | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
 | 3     | +2                | Stat Increase, Subclass       | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
 | 4     | +2                | Adaptive Guard                | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
-| 5     | +3                | War Leader                    | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
+| 5     | +3                | Battlefield Inspiration       | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
 | 6     | +3                | Subclass Feature              | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Stat Increase                 | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
 | 8     | +3                | Fearless Cry                  | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
@@ -71,7 +71,6 @@ Berzerker, Wrestler, Monk
 | ------------------ |
 | [[Element Weaver]] |
 
-
 ## Level 4: Adaptive Guard
 
 As an Action you can raise your guard against incoming attacks. You gain a bonus to your Armour Class equal to the number of Enemies within 5 feet of you. This bonus lasts until the start of your next turn.
@@ -81,6 +80,7 @@ You can use this feature twice, and regain all expended uses when you finish a S
 ## Level 5: Battlefield Inspiration
 
 When you use your Battlecry feature each Ally within 15 feet of you, that can see or hear you, gains 1d8 Temporary Hit Points.
+
 ## Level 6: Roughhousing
 
 When a creature fails a saving throw against your Dirty Fighting feature, it takes 2d8 Bludgeoning damage. On a success, it takes half damage.

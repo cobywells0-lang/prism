@@ -16,7 +16,7 @@
 | 2     | +2                | Uniting Banner          | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
 | 3     | +2                | Stat Increase, Subclass | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
 | 4     | +2                | Incite Tactic           | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
-| 5     | +3                |                         | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
+| 5     | +3                | Situational Awareness   | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
 | 6     | +3                | Subclass Feature        | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Stat Increase           | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
 | 8     | +3                |                         | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
@@ -59,7 +59,7 @@ When you use your Commanding Presence feature, you can choose to gain one of the
 
 **Coordinated Tactic:** You may target one additional creature, which also gains the benefits of Commanding Presence.
 
-Once you use this feature you cannot use it again until you finish a Long Rest. You can expend an Exertion Die to regain an expended use (no action required).
+Once you use this feature you cannot use it again until you finish a Short or Long Rest. You can expend an Exertion Die to regain an expended use (no action required).
 
 ## Level 5: Situational Awareness
 
