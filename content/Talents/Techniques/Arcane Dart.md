@@ -6,4 +6,4 @@
 | **Type** | **Duration**  | **Somatics**         | **Area** |
 | Magic    | Instantaneous | Arm                  | -        |
 
-As an Action you produce a small projectile of solid magic in your hand and launch it. Make a ranged magic attack against one creature within range. On a hit, it takes 1d4 Anima damage.
+You produce a small projectile of solid magic in your hand and launch it. Make a ranged magic attack against one creature within range. On a hit, it takes 1d4 Anima damage.

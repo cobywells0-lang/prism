@@ -8,6 +8,6 @@
 
 **Tools:** [[Alchemy Kit]], [[Healing Kit]]
 
-As an Action you produce a simple balm and apply it to a creature within 5 feet. The target regains a number of Hit Points equal to 1d8 plus your Talent bonus.
+You produce a simple balm and apply it to a creature within 5 feet. The target regains a number of Hit Points equal to 1d8 plus your Talent bonus.
 
 **When cast at higher levels:** Healing increases by 1d8 for every level over 1st.
