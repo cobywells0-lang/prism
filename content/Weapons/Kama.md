@@ -2,7 +2,7 @@
 **Weight.** 0.5kg
 **Cost.** 1 GP
 
-A kama is a modified or repurposed agricultural scythe, popular with performers of certain martial arts for the versatility of the weapon’s unique shape.
+A kama is a modified or repurposed agricultural scythe, popular with performers of certain martial arts for the versatility of the weapon’s unique shape. 
 ### Kama Basic Ability
 
 | Level    | Cast Actions | Stats            | Range    |

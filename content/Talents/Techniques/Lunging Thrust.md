@@ -8,4 +8,4 @@
 
 **Weapons:** [[Arming Sword]], [[Halberd]], [[Rapier]]
 
-With two Actions you lean hard into your strike, attacking with the very point of your weapon. Make a melee weapon attack against one creature within range. On a hit, it takes 2d6 Piercing damage.
+You lean hard into your strike, attacking with considerable reach. Make a melee weapon attack against one creature within range. On a hit, it takes 2d6 Piercing damage.
