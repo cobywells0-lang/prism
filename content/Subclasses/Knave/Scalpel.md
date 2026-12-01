@@ -26,13 +26,13 @@ You have a knack for keeping people alive - even if your methods are disagreeabl
 
 ### Level 6: Balancing Humours
 
-When you expend Transfusion dice to heal a creature, you can expend two additional Transfusion dice in order to remove the Bleeding, Dazed or Sickened condition from your target. You can remove multiple of these conditions at the same time, expending two Transfusion dice for each. Transfusion dice expended in this way are not added to the healing total.
+When you expend Transfusion dice to heal a creature, you can expend two additional Transfusion dice in order to remove the [[Bleeding]], [[Dazed]] or [[Sickened]] condition from your target. You can remove multiple of these conditions at the same time, expending two Transfusion dice for each. Transfusion dice expended in this way are not added to the healing total.
 
-### Level 10: Cleaner Blood
+### Level 8: Cleaner Blood
 
 You grow more proficient in gathering and storing vitalic essence. Your Transfusion dice increase in size to d8s, and now last 1 hour before expiring.
 
-### Level 13: Coagulation
+### Level 12: Coagulation
 
 When you would take damage, you can expend one Transfusion die, roll it, and reduce the damage taken by the amount rolled, to a minimum of zero.
 

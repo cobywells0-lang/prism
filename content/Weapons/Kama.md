@@ -2,13 +2,8 @@
 **Weight.** 0.5kg
 **Cost.** 1 GP
 
-A kama is a modified or repurposed agricultural scythe, popular with performers of certain martial arts for the versatility of the weapon’s unique shape. 
-### Kama Basic Ability
+A kama is a modified or repurposed agricultural scythe, popular with performers of certain martial arts for the versatility of the weapon’s unique shape. While holding a Kama, you can perform the following actions:
 
-| Level    | Cast Actions | Stats            | Range    |
-| -------- | ------------ | ---------------- | -------- |
-| 1        | 1            | Physique/Agility | 5 feet   |
-| **Uses** | **Sustain**  | **Components**   | **Area** |
-| -        | -            | Weapon (kama)    | -        |
+**Slash (Agility, 1 Action).** Make a melee weapon attack against one creature within 5 feet. On a hit, it takes 1d6 Slashing damage.
 
-You slash or pick with a kama. Make a melee attack against one creature within range. On a hit, it takes 1d6 Slashing/Piercing damage.
+**Pick (Finesse, 1 Action).** Make a melee weapon attack against one creature within 5 feet. On a hit, it takes 1d4 Piercing damage.

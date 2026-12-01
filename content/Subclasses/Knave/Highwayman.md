@@ -21,8 +21,8 @@ You have a knack for getting what you want from people who would typically rathe
 
 ### Level 6: 
 
-### Level 10:
+### Level 8:
 
-### Level 13:
+### Level 12:
 
 ### Level 16:

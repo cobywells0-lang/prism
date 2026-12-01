@@ -2,13 +2,8 @@
 **Weight.** 1kg
 **Cost**. 3 GP
 
-A Longbow is a large weapon used to fire arrows as ammunition. While they require physical strength and intensive training to use effectively, they are one of the most fearsome weapons available when put in the right hands.
-### Longbow Basic Ability
+A Longbow is a large weapon used to fire arrows as ammunition. While they require physical strength and intensive training to use effectively, they are one of the most fearsome weapons available when put in the right hands. While holding a Longbow, you can perform the following actions:
 
-| Level    | Cast Actions | Stats            | Range    |
-| -------- | ------------ | ---------------- | -------- |
-| 1        | 3            | Finesse/Physique | 300 feet |
-| **Uses** | **Sustain**  | **Components**   | **Area** |
-| -        | -            | Weapon (longbow) | -        |
+**Quickshot (Agility, 2 Actions).** Make a ranged weapon attack against one creature within 150 feet. On a hit, it takes 2d6 Piercing damage.
 
-You loose an arrow from a longbow. Make a ranged attack against one creature within range. On a hit, it takes 3d10 Piercing damage.
+**Sharpshot (Finesse, 3 Actions).** Make a ranged weapon attack against one creature within 300 feet. On a hit, it takes 3d10 Piercing damage.

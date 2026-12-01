@@ -2,13 +2,8 @@
 **Weight.** 1kg
 **Cost.** 10 GP
 
-A rapier is a one-handed duelling sword, characterised by a long, needle-like thrusting blade. A favourite of nobility for its complex construction and elegant style.
-### Rapier Basic Ability
+A rapier is a one-handed duelling sword, characterised by a long, needle-like thrusting blade. A favourite of nobility for its complex construction and elegant style. While holding a Rapier, you can perform the following actions:
 
-| Level    | Cast Actions | Stats           | Range    |
-| -------- | ------------ | --------------- | -------- |
-| 1        | 2            | Finesse/Agility | 5 feet   |
-| **Uses** | **Sustain**  | **Components**  | **Area** |
-| -        | -            | Weapon (rapier) | -        |
+**Thrust (Finesse, 2 Actions).** Make a melee weapon attack against one creature within 5 feet. On a hit, it takes 2d8 Piercing damage.
 
-You lunge with a rapier. Make a weapon attack against one creature within range. On a hit, it takes 2d6 Piercing damage.
+**Cut (Finesse, 1 Action).** Make a melee weapon attack against one creature within 5 feet. On a hit, it takes 1d6 Slashing damage.

@@ -17,7 +17,7 @@ When you use Mould Anima, you can choose to create an Arcane Anchor, instead of 
 
 As an Action while you are on the same plane as your Arcane Anchor, you teleport to the anchor's space, and it is destroyed. If the Arcane Anchor's space is otherwise occupied, you teleport to the nearest unoccupied space that can accommodate your size.
 
-### Level 8: Warpweaving
+### Level 7: Warpweaving
 
 When you teleport to your Arcane Anchor, you gain one of the following benefits:
 
@@ -29,4 +29,6 @@ When you teleport to your Arcane Anchor, you gain one of the following benefits:
 
 **Passenger.** You teleport one willing creature within 5 feet with you to your destination. This creature teleports to the nearest unoccupied space that can accommodate its size.
 
-### Level 13: 
+### Level 11: 
+
+### Level 15:

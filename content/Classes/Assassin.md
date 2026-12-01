@@ -10,24 +10,24 @@
 
 ###### Assassin Core Features
 
-| Level | Proficiency Bonus | Class Features          | Techniques Known | Talents Known | L1  | L2  | L3  | L4  | L5  | L6  | L7  | L8  |
-| ----- | ----------------- | ----------------------- | ---------------- | ------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1     | +2                | Assassinate             | 2                | 3             | 3   | -   | -   | -   | -   | -   | -   | -   |
-| 2     | +2                | Soft Footed, Swiftness  | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
-| 3     | +2                | Stat Increase, Subclass | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
-| 4     | +2                |                         | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
-| 5     | +3                |                         | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
-| 6     | +3                | Subclass Feature        | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
-| 7     | +3                | Stat Increase           | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
-| 8     | +3                |                         | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
-| 9     | +4                | Extra Action            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
-| 10    | +4                | Subclass Feature        | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
-| 11    | +4                | Stat Increase           | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
-| 12    | +4                |                         | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
-| 13    | +5                |                         | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
-| 14    | +5                | Subclass Feature        | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
-| 15    | +5                | Stat Increase           | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
-| 16    | +5                |                         | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
+| Level | Proficiency Bonus | Class Features            | Techniques Known | Talents Known | L1  | L2  | L3  | L4  | L5  | L6  | L7  | L8  |
+| ----- | ----------------- | ------------------------- | ---------------- | ------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1     | +2                | Assassinate               | 2                | 3             | 3   | -   | -   | -   | -   | -   | -   | -   |
+| 2     | +2                | Soft Footed, Swiftness    | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
+| 3     | +2                | Assassin Subclass         | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
+| 4     | +2                |                           | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
+| 5     | +3                | Advancement               | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
+| 6     | +3                |                           | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
+| 7     | +3                | Subclass Feature          | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
+| 8     | +3                |                           | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
+| 9     | +4                | Extra Action, Advancement | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
+| 10    | +4                |                           | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
+| 11    | +4                | Subclass Feature          | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
+| 12    | +4                |                           | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
+| 13    | +5                | Advancement               | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
+| 14    | +5                |                           | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
+| 15    | +5                | Subclass Feature          | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
+| 16    | +5                |                           | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
 
 ## Level 1: Assassinate
 
@@ -41,26 +41,27 @@ You can walk, climb and jump silently. Additionally, when you fall the distance 
 
 Your time in the field has granted you greater mobility. Your Speed increases by 5 feet. This bonus increases when you reach Assassin level 6 (10 feet).
 
-## Level 3: Stat Increase
-
-Increase one of your two lowest stats by +1 (if multiple stats are tied for second lowest, any tied stat is valid). Then increase any one stat of your choice by +1, to a maximum of +5. You then gain one Mastery of your choice, which you meet the prerequisites for.
-
-You gain this feature again at Assassin levels 7, 11 and 15.
-
 ## Level 3: Assassin Subclass
 
 You gain an Assassin subclass of your choice. A subclass is a specialization that grants you features at certain Assassin levels. For the rest of your career, you gain each of your subclass’s features that are of your Assassin level or lower.
 
-
-
 ## Level 4: 
 
 
+## Level 5: Advancement
 
-## Level 5: 
+Your skill expands in both breadth and depth. You gain the following benefits:
+
+**Stat Increase.** Increase three stats of your choice by +1. You can increase the same stat multiple times, but you cannot increase any stat beyond your Proficiency Bonus.
+
+**Mastery.** Gain one Mastery of your choice, for which you meet the prerequisites.
+
+You gain this feature again at Assassin levels 9 and 13.
 
 
 ## Level 6:
+
+## Level 8:
 
 ## Level 9: Extra Action
 

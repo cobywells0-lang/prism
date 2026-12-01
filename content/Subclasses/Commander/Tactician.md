@@ -19,10 +19,10 @@ When you use your Uniting Banner feature, you can choose to modify its effects. 
 
 **Backline.** Allies that start their turn within this area have Advantage on the first attack roll they make on that turn.
 
-### Level 6:
+### Level 7:
 
-### Level 10: Unbroken Lines
+### Level 11: Unbroken Lines
 
 Creatures of your choice must spend 10 feet of movement in order to cross into, or out of, the Emanation of your Uniting Banners.
 
-### Level 14:
+### Level 15:

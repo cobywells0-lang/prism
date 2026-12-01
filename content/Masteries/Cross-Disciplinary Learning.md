@@ -1,8 +1,5 @@
+Your curiosity has led you to research techniques beyond what feels natural to you. 
 
-Your curiosity has led you to research techniques beyond what feels natural to you. Choose one class you do not have any levels in. You gain the following benefits:
+Choose a class. You learn one technique and one 1st-level talent from your chosen class's talent list. You can cast the 1st-Level talent without expending a Stamina point. Once you cast it in this way, you cannot cast it thus again until you finish a Long Rest.
 
-**Class Basics.** You learn one Technique and one 1st-level Talent from your chosen class's Talent list.
-
-**New Tactics.** You can choose to learn 1st-level Talents from your chosen class's Talent list, instead of your own, whenever you learn new Talents.
-
-You can gain this Mastery multiple times, choosing a different class each time. If you later gain a level in a class chosen for this Mastery, you most replace this Mastery with another you are eligible to learn.
+You can gain this Mastery multiple times, choosing a different class each time.

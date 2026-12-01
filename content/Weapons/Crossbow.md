@@ -1,4 +1,4 @@
-**Traits.** Two-Handed, Stock, Ammunition (Bolt), Reload (1A), Light, Simple
+**Traits.** Two-Handed, Stock, Ammunition (Bolt), Reload, Simple
 **Weight.** 3kg
 **Cost.** 6 GP
 
