@@ -1,4 +1,4 @@
-**Traits.** Two-Handed, Ammunition (Arrow), Heavy, Specialist
+**Traits.** Two-Handed, Ammunition (Arrow), Specialist
 **Weight.** 1kg
 **Cost**. 3 GP
 

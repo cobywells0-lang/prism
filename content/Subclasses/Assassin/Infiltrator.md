@@ -6,10 +6,10 @@ When you reach an Assassin level specified in the Infiltrator Talents table, you
 
 **Infiltrator Talents**
 
-| Level | Talents |
-| ----- | ------- |
-| 3rd   |         |
-| 5th   |         |
+| Assassin Level | Talents |
+| -------------- | ------- |
+| 3rd            |         |
+| 5th            |         |
 
 ### Level 3: Borrowed Face
 
@@ -19,8 +19,8 @@ A creature familiar with the target can see through the disguise with a successf
 
 Once you use this feature you cannot use it again until you finish a Short or Long Rest, unless you expend a Level 2+ Stamina point to use it again.
 
-### Level 6:
+### Level 7:
 
-### Level 10:
+### Level 11:
 
-### Level 14:
+### Level 15:

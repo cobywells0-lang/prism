@@ -6,10 +6,10 @@ When you reach a Knave level specified in the Scalpel Talents table, you thereaf
 
 **Scalpel Talents**
 
-| Level | Talents                               |
-| ----- | ------------------------------------- |
-| 3rd   | [[Healing Balm]], [[Twist the Blade]] |
-| 5th   | [[Exsanguinate]]                      |
+| Knave Level | Talents                               |
+| ----------- | ------------------------------------- |
+| 3rd         | [[Healing Balm]], [[Twist the Blade]] |
+| 5th         | [[Exsanguinate]]                      |
 ### Level 3: Transfusion
 
 You have a pool of d6 Transfusion dice, up to a maximum of 10d6, which starts empty. As an Action while you have Transfusion dice, you can expend any number of them, roll them, and heal one creature within 5 feet of you by the total rolled. A creature healed in this way is Bloodied until the end of its next turn. Unused Transfusion dice expire 10 minutes after you gain them.

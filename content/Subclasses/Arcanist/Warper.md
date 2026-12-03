@@ -6,10 +6,10 @@ When you reach an Arcanist level specified in the Warper Talents table, you ther
 
 **Warper Talents**
 
-| Level | Talents                                                            |
-| ----- | ------------------------------------------------------------------ |
-| 3rd   | [[Dodge Roll]], [[Razor Dash]], [[Impose Will]], [[Pommel Strike]] |
-| 5th   | [[Blade Vortex]], [[Spirit Chain]]                                 |
+| Arcanist Level | Talents                                                            |
+| -------------- | ------------------------------------------------------------------ |
+| 3rd            | [[Dodge Roll]], [[Razor Dash]], [[Impose Will]], [[Pommel Strike]] |
+| 5th            | [[Blade Vortex]], [[Spirit Chain]]                                 |
 
 ### Level 3: Arcane Anchor
 

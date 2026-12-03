@@ -6,10 +6,10 @@ When you reach a Brawler level specified in the Element Weaver Talents table, yo
 
 **Element Weaver Talents**
 
-| Level | Talents                                                      |
-| ----- | ------------------------------------------------------------ |
-| 3rd   | [[Ice Lance]], [[Lime Jelly]], [[Spew Flame]], [[Volt Walk]] |
-| 5th   | [[Cloudstep]], [[Dragon Orb]]                                |
+| Brawler Level | Talents                                                      |
+| ------------- | ------------------------------------------------------------ |
+| 3rd           | [[Ice Lance]], [[Lime Jelly]], [[Spew Flame]], [[Volt Walk]] |
+| 5th           | [[Cloudstep]], [[Dragon Orb]]                                |
 
 ### Level 3: Elemental Arms
 

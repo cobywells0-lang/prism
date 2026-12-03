@@ -1,4 +1,4 @@
-**Traits.** Two-Handed, Chain, Flow, Heavy, Specialist
+**Traits.** Two-Handed, Chain, Specialist
 **Weight.** 2kg
 **Cost.** 4 GP
 

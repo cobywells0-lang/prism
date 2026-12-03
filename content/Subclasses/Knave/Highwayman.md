@@ -6,10 +6,10 @@ When you reach a Knave level specified in the Highwayman Talents table, you ther
 
 **Highwayman Talents**
 
-| Level | Talents                                                |
-| ----- | ------------------------------------------------------ |
-| 3rd   | [[Cleave]], [[Taunt]], [[Tri-Shot]], [[Pommel Strike]] |
-| 5th   | [[Spirit Chain]], [[Warpath]]                          |
+| Knave Level | Talents                                                |
+| ----------- | ------------------------------------------------------ |
+| 3rd         | [[Cleave]], [[Taunt]], [[Tri-Shot]], [[Pommel Strike]] |
+| 5th         | [[Spirit Chain]], [[Warpath]]                          |
 
 ### Level 3: Bandit's Knack
 

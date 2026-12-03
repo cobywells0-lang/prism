@@ -1,12 +1,13 @@
 Medium Undead Summon, Level equal to summoner's level
 
-| Finesse | Physique | Agility | Soul | Instinct | Intelligence |
-| ------- | -------- | ------- | ---- | -------- | ------------ |
-| +1      | +3       | +1      | +0   | +2       | +0           |
+|          | Finesse | Physique | Agility | Soul | Instinct | Intelligence |
+| -------- | ------- | -------- | ------- | ---- | -------- | ------------ |
+| **Stat** | +1      | +3       | +1      | +0   | +2       | +0           |
+| **Save** | +4      | +7       | +4      | +3   | +5       | +3           |
 
 **Speed:** 20 feet (Walk)
-**AC:** 10 plus Level and Agility bonus
-**HP:** 1 per Level
+**AC:** 19 (6xPB+Agi)
+**HP:** 3 (1 per Level)
 
 **Immunities:** Corruption, Piercing, Charmed, Frightened
 **Damage Reductions:** Slashing equal to Level

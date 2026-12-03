@@ -1,4 +1,4 @@
-**Traits.** One-Handed, Thrown, Light, Specialist
+**Traits.** One-Handed, Thrown, Specialist
 **Weight.** 0.5kg
 **Cost.** 0.5 GP
 

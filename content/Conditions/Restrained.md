@@ -9,6 +9,4 @@ While Restrained, one or more limbs have been bound or otherwise disabled. While
 | Leg  | Walking, swimming                                   |
 | Tail | Specific tail attacks, weapon attacks if prehensile |
 | Wing | Flying                                              |
-For each Restrained leg, your Walking and Swimming Speeds are reduced by 5 feet. If all legs are Restrained, your Walking and Swimming Speeds become 0.
-
-If any wing is Restrained, your Flying Speed becomes 0.
+Each Movement Type uses a different type of limb, as shown [[Movement Types|here]]. For each Restrained limb used in a Movement Type, your Speed with that Movement Type is reduced by 5 feet. If all limbs used in a Movement Type are Restrained, your Speed with that Movement Type cannot be greater than 0.

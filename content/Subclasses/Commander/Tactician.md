@@ -6,10 +6,10 @@ When you reach a Commander level specified in the Tactician Talents table, you t
 
 **Tactician Talents**
 
-| Level | Talents |
-| ----- | ------- |
-| 3rd   |         |
-| 5th   |         |
+| Commander Level | Talents |
+| --------------- | ------- |
+| 3rd             |         |
+| 5th             |         |
 
 ### Level 3: War Leader's Formation
 

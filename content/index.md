@@ -4,7 +4,7 @@ Prism is an independently developed tabletop roleplaying game designed with a fo
 
 Prism is currently in pre-Beta, and all content is subject to change.
 
-To get started, try visiting [[Checks]], [[Talent Rules]] and [[Creating a Character]]!
+To get started, try visiting [[Checks]], [[Talent Rules]] and [[Creating a Hero]]!
 
 If you have any questions or feedback, please reach out to @blu5 on Discord.
 

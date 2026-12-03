@@ -33,7 +33,7 @@
 
 As an Action you prepare to strike. The next weapon attack you make before the end of your turn is Precise.
 
-A Precise attack is made with Advantage. On a hit, it deals an extra 1d10 Weapon damage.
+A Precise attack is made with Advantage. On a hit, it deals an extra 2d8 Weapon damage.
 
 You can use this feature twice, and regain all expended uses when you finish a Short or Long Rest. You gain more uses when you reach Deadeye levels 5 (3 uses), 9 (4 uses) and 13 (5 uses).
 

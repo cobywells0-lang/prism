@@ -6,10 +6,10 @@ When you reach a Shifter level specified in the Colony Talents table, you therea
 
 **Colony Talents**
 
-| Level | Talents                        |
-| ----- | ------------------------------ |
-| 3rd   | [[False Face]], [[Lime Jelly]] |
-| 5th   |                                |
+| Shifter Level | Talents                        |
+| ------------- | ------------------------------ |
+| 3rd           | [[False Face]], [[Lime Jelly]] |
+| 5th           |                                |
 
 ### Level 3: Uncanny Proportions
 

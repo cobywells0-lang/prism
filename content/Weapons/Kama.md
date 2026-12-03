@@ -1,4 +1,4 @@
-**Traits.** One-Handed, Light, Simple
+**Traits.** One-Handed, Simple
 **Weight.** 0.5kg
 **Cost.** 1 GP
 

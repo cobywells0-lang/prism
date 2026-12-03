@@ -40,7 +40,7 @@ Once you use this feature, you cannot use it again until you complete a Short or
 
 You’ve practiced advanced techniques until they feel like second nature. Choose up to two 1st-level Weapon Talents you know. They become your Combat Drills. You can choose to cast a Combat Drill without expending a Stamina point. You can use this feature twice, and regain all expended uses when you finish a Long Rest.
 
-The maximum level of your Battle Drills increase at Warrior level 9 (Level 2) and 13 (Level 3). You can swap one Battle Drill for another Weapon Talent you know whenever you gain a Warrior level.
+The maximum level of your Combat Drills increase at Warrior level 9 (Level 2) and 13 (Level 3). You can swap one Combat Drill for another Weapon Talent you know whenever you gain a Warrior level.
 
 ## Level 2: Swiftness
 
@@ -74,7 +74,7 @@ You gain this feature again at Warrior levels 9 and 13.
 
 ## Level 7: Redoubled Offence
 
-When you use your Battle Stamina ability, you can regain half of your expended Hit Points and regain one expended use of Combat Drills. Once you use Battle Stamina in this way, you cannot use it thus again until you finish a Long Rest.
+When you use your Battle Stamina ability, you can additionally regain half of your expended Hit Points and all expended uses of Combat Drills. Once you use Battle Stamina in this way, you cannot use it thus again until you finish a Long Rest.
 
 ## Level 9: Extra Action
 
