@@ -1,0 +1,7 @@
+An Equipment Action is an action made available to a creature while they have a particular piece of equipment equipped. Equipment Actions require no external talents, features or resources in order to be cast, unless stated otherwise. If an Equipment Action has an internal resource (for example, an action that can be cast once per day), that resource is specific to that item. A creature may cast it multiple times if they have multiple copies of the same item, but a second creature given that same item may not cast that action if it has already been cast by another creature.
+
+### Basic Weapon Attacks
+
+A Basic Weapon Attack is an attack granted by a weapon as an Equipment Action. It is the most common Equipment Action granted by weapons, though some weapons may grant actions that are not attacks.
+
+**Attack Rolls.** Basic Weapon Attacks differ from attacks made via talents or features in that they utilise only one Stat for the attack roll. The stat used is stated alongside the action cost. If the weapon is Simple, you always add your Proficiency bonus to the attack roll. If the weapon is Specialist, you add your Proficiency bonus to the attack roll only if you have Proficiency with the weapon.

@@ -16,4 +16,4 @@ You have layers of thick, protective fur. You have Frost Damage Reduction equal 
 
 ### Tusk Toss
 
-As an Action you can attempt to knock a creature away with your tusks. One creature within 5 feet must make an Agility saving throw. On a failed save it takes 1d8 Bludgeoning damage and is pushed 15 feet away from you. You can use this feature a number of times equal to your Proficiency bonus, and regain all expended uses when you finish a Long Rest.
+As an Action you can attempt to knock a creature away with your tusks. One creature within 5 feet must make an Agility saving throw (DC Physique/Agility). On a failed save it takes 1d8 Bludgeoning damage and is pushed 15 feet away from you. You can use this feature a number of times equal to your Proficiency bonus, and regain all expended uses when you finish a Long Rest.

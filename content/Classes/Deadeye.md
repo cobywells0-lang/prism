@@ -39,7 +39,7 @@ You can use this feature twice, and regain all expended uses when you finish a S
 
 ## Level 2: Called Shots
 
-Your composure in combat is equal parts inspiring and uncanny. When you score a Critical Hit, you can choose where your strike lands. The target suffers one of the following effects, depending on where you choose to strike.
+Your composure in combat is equal parts inspiring and uncanny. When you hit a creature with a Precise attack or score a Critical Hit, you can choose where your strike lands. The target suffers one of the following effects, depending on where you choose to strike.
 
 | Body Part | Effect                                                                          |
 | --------- | ------------------------------------------------------------------------------- |
@@ -60,6 +60,10 @@ Desperado, Duelist, Sniper, 
 ## Level 4: Lined-Up
 
 The first attack you make after rolling Initiative is Precise.
+
+### Level 4: Reliable Aim
+
+When you would miss an attack made against an unattended non-magical object, such as a rope, padlock, or candle wick, you hit instead.
 
 ## Level 5: Advancement
 

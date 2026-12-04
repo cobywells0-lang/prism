@@ -1,7 +1,7 @@
 ### Starting Combat
 Combat begins immediately after a creature performs an action that would prompt an aggressive response from other creatures. This triggering action may be an attack, in which case that attack is resolved before combat begins.
 
-When combat begins, each creature involved must roll for Initiative. You roll a Check using your Instinct bonus. The result of this check is your Initiative Score
+When combat begins, each creature involved must roll for Initiative. You roll a Check using your Instinct bonus. The result of this check is your Initiative Score. If multiple creatures roll the same Initiative Score, the one with the higher Instinct bonus goes first. If they have the same Instinct bonus, Heroes go first.
 
 Creatures take their turns one after the other, in descending order of Initiative Scores - highest Initiative Score first. When the final creature in the Initiative order finishes its turn, the next round of combat begins and takes place in the same order.
 

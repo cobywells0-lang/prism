@@ -15,7 +15,7 @@ Medium Undead Summon, Level equal to summoner's level
 
 ### Actions
 
-**Rend.** 2A, 5 ft melee attack, summoner's [[Raise Wight]] Talent bonus to hit, 1d4 Vitalic damage and 1d6 Slashing damage on hit.
+**Rend.** 2A, 5 ft melee attack, Talent bonus to hit, 1d4 Vitalic damage and 1d6 Slashing damage on hit.
 
 ### Features
 

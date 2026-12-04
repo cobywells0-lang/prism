@@ -13,7 +13,7 @@ Tiny Elemental Summon, Level equal to Summoner's Level
 **Vulnerabilities:** -
 ### Actions
 
-**Rend.** 1A (once per turn), 5ft magic melee attack, summoner's [[Talents/2nd Level/Pocket Phoenix|Pocket Phoenix]] Talent bonus to hit, 4d10 Fire damage on a hit
+**Rend.** 1A (once per turn), 5ft magic melee attack, Talent bonus to hit, 4d10 Fire damage on a hit
 
 ### Features
 

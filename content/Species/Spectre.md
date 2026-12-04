@@ -10,7 +10,7 @@ As a Spectre, you have the following species features:
 
 As an Action, you can temporarily sever the tie between your spirit and your body. You manifest as your spirit in an unoccupied space within 5 feet of your body, which remains dormant until you return to it.
 
-For 10 Minutes, your spirit is [[Incorporeal]], cannot fall, and has a Fly Speed equal to your Speed. Your spirit otherwise shares the features, stats, talents and resources of your body. Your body is [[Unconscious]] and considered dead until you return to it. All equipment remains with your body.
+For 10 Minutes, your spirit is [[Incorporeal]] and [[Floating]], and has a Fly Speed equal to your Speed. Your spirit otherwise shares the features, stats, talents and resources of your body. Your body is [[Unconscious]] and considered dead until you return to it. All equipment remains with your body.
 
 When the duration ends, when your spirit takes damage, or when you choose to return (no Action required), you return to your body and lose all effects granted by this feature. Any damage your spirit took is dealt to your body as Corruption damage when you return.
 

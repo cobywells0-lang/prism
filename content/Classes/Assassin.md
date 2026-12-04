@@ -15,7 +15,7 @@
 | 1     | +2                | Assassinate               | 2                | 3             | 3   | -   | -   | -   | -   | -   | -   | -   |
 | 2     | +2                | Soft Footed, Swiftness    | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
 | 3     | +2                | Assassin Subclass         | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
-| 4     | +2                |                           | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
+| 4     | +2                | Pre-Emptive Strike        | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
 | 5     | +3                | Advancement               | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
 | 6     | +3                |                           | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
 | 7     | +3                | Subclass Feature          | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
@@ -31,7 +31,9 @@
 
 ## Level 1: Assassinate
 
-Once per turn, immediately after you hit a creature with a weapon attack you made with Advantage, you can attempt to assassinate the target (no action required). The target takes extra damage equal to your Assassinate value. If that damage reduces it to a number of Hit Points equal to or lower than your Assassinate value, it instead falls to 0 Hit Points. Your Assassinate value is equal to your Assassin level plus 3.
+Once per turn, immediately after you hit a creature with a weapon attack you made with Advantage, you can attempt to assassinate the target (no action required). The target takes an additional 1d8 Weapon damage. If that damage reduces it to a number of Hit Points equal to or lower than the amount of extra damage rolled, it instead falls to 0 Hit Points.
+
+The damage of this feature increases when you reach Assassin levels 5 (2d8), 9 (3d8) and 13 (4d8).
 
 ## Level 2: Soft Footed
 
@@ -45,8 +47,9 @@ Your time in the field has granted you greater mobility. Your Speed increases by
 
 You gain an Assassin subclass of your choice. A subclass is a specialization that grants you features at certain Assassin levels. For the rest of your career, you gain each of your subclass’s features that are of your Assassin level or lower.
 
-## Level 4: 
+## Level 4: Pre-Emptive Strike
 
+You understand the value of a quick kill. Immediately after you roll Initiative, but before the first turn is taken, you can move up to your Speed and take one Action. If you use this Action to make a weapon attack, you make that attack with Advantage. If multiple creatures have this feature, their actions are resolved in Initiative order.
 
 ## Level 5: Advancement
 

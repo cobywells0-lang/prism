@@ -6,3 +6,6 @@ For example, take a Talent that calls for a DC 12 Soul saving throw. If targeted
 
 ### Difficulty Class
 The DC of a saving throw is determined by the [[Talent bonus]] of the triggering Talent. It is four multiplied by the Talent bonus.
+
+### Class Features
+The DC of saving throws called for by Class or Subclass features are determined by the Class Core Stats. 

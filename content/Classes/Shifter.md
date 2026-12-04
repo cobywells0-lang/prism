@@ -10,30 +10,28 @@
 
 ###### Shifter Core Features
 
-| Level | Proficiency Bonus | Class Features                 | Primal Energy | Techniques Known | Talents Known | L1  | L2  | L3  | L4  | L5  | L6  | L7  | L8  |
-| ----- | ----------------- | ------------------------------ | ------------- | ---------------- | ------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1     | +2                | Primal Energy, Bestial Weapons | 4             | 2                | 3             | 3   | -   | -   | -   | -   | -   | -   | -   |
-| 2     | +2                | Natural Armour, Swiftness      | 5             | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
-| 3     | +2                | Shifter Subclass               | 6             | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
-| 4     | +2                | Self Preservation              | 7             | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
-| 5     | +3                | Advancement                    | 8             | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
-| 6     | +3                | Bloodsense                     | 8             | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
-| 7     | +3                | Subclass Feature               | 9             | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
-| 8     | +3                | Elemental Armour               | 9             | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
-| 9     | +4                | Extra Action, Advancement      | 10            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
-| 10    | +4                |                                | 10            | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
-| 11    | +4                | Subclass Feature               | 11            | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
-| 12    | +4                |                                | 11            | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
-| 13    | +5                | Advancement                    | 12            | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
-| 14    | +5                |                                | 12            | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
-| 15    | +5                | Subclass Feature               | 13            | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
-| 16    | +5                |                                | 13            | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
+| Level | Proficiency Bonus | Class Features                      | Primal Energy | Techniques Known | Talents Known | L1  | L2  | L3  | L4  | L5  | L6  | L7  | L8  |
+| ----- | ----------------- | ----------------------------------- | ------------- | ---------------- | ------------- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1     | +2                | Primal Energy, Bestial Weapons      | 4             | 2                | 3             | 3   | -   | -   | -   | -   | -   | -   | -   |
+| 2     | +2                | Natural Armour, Swiftness           | 5             | 3                | 4             | 4   | -   | -   | -   | -   | -   | -   | -   |
+| 3     | +2                | Shifter Subclass                    | 6             | 3                | 5             | 4   | 2   | -   | -   | -   | -   | -   | -   |
+| 4     | +2                | Self Preservation, Primal Endurance | 7             | 3                | 6             | 4   | 3   | -   | -   | -   | -   | -   | -   |
+| 5     | +3                | Advancement                         | 8             | 3                | 7             | 4   | 3   | 2   | -   | -   | -   | -   | -   |
+| 6     | +3                | Bloodsense                          | 8             | 3                | 8             | 4   | 4   | 3   | -   | -   | -   | -   | -   |
+| 7     | +3                | Subclass Feature                    | 9             | 4                | 9             | 5   | 4   | 3   | 1   | -   | -   | -   | -   |
+| 8     | +3                | Elemental Armour                    | 9             | 4                | 10            | 5   | 4   | 4   | 2   | -   | -   | -   | -   |
+| 9     | +4                | Extra Action, Advancement           | 10            | 4                | 11            | 5   | 4   | 4   | 3   | 1   | -   | -   | -   |
+| 10    | +4                |                                     | 10            | 4                | 12            | 5   | 5   | 4   | 3   | 2   | -   | -   | -   |
+| 11    | +4                | Subclass Feature                    | 11            | 4                | 13            | 5   | 5   | 4   | 3   | 3   | 1   | -   | -   |
+| 12    | +4                |                                     | 11            | 5                | 14            | 6   | 5   | 4   | 3   | 3   | 2   | -   | -   |
+| 13    | +5                | Advancement                         | 12            | 5                | 15            | 6   | 5   | 4   | 3   | 3   | 2   | 1   | -   |
+| 14    | +5                |                                     | 12            | 5                | 16            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | -   |
+| 15    | +5                | Subclass Feature                    | 13            | 5                | 17            | 6   | 5   | 4   | 3   | 3   | 2   | 2   | 1   |
+| 16    | +5                |                                     | 13            | 5                | 18            | 6   | 5   | 4   | 3   | 3   | 3   | 2   | 1   |
 
 ## Level 1: Primal Energy
 
 You have 4 Primal Energy points, which you can expend to empower certain Shifter abilities. You regain all expended Primal Energy points when you finish a Long Rest. The maximum number of Primal Energy points you have increases when you reach certain Shifter levels, as shown in the Primal Energy column of the Shifter Core Features table.
-
-You can expend a Stamina point to regain up to a number of expended Primal Energy points equal to the level of the Stamina point expended (no action required).
 
 ## Level 1: Bestial Weapons
 
@@ -59,11 +57,17 @@ Your bestial features grant you greater mobility. Your Speed increases by 5 feet
 
 You gain a Shifter subclass of your choice. A subclass is a specialization that grants you features at certain Shifter levels. For the rest of your career, you gain each of your subclass’s features that are of your Shifter level or lower.
 
-Kaiju/elemental, Lycanthrope, 
+| Shifter Subclasses |
+| ------------------ |
+| [[Colony]]         |
 
 ## Level 4: Self Preservation
 
 Your body moves to avoid danger before you consciously recognise the threat. You can use your Instinct bonus in place of your Agility bonus when forced to make an Agility saving throw
+
+## Level 4: Primal Endurance
+
+You can refocus your instincts. As an Action you expend one Stamina point. You regain a number of Primal Energy points equal to 1 plus the level of the expended Stamina point.
 
 ## Level 5: Advancement
 

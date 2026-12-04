@@ -17,6 +17,8 @@ You can contort your form to catch your prey unaware. You gain the following ben
 
 **Stretched Limbs.** When you make an Empowered attack using your Bestial Weapons, the range of that attack increases by 10 feet.
 
+**Unnatural Stride.** When you take the Move action on your turn, you can expend one Primal Energy point to double your Speed until the end of your turn.
+
 **Contorted Body.** You have Advantage on saving throws made to end the [[Grappled]] condition.
 
 ### Level 7: Oozing

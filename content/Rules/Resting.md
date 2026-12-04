@@ -10,6 +10,8 @@ If you spend at least one day and one night consecutively resting in a safe loca
 
 **Stamina.** You regain all expended Stamina points.
 
+**Exhaustion.** You lose one stack of [[Exhausted]].
+
 **Features.** Some class and species features have limited uses which may be regained.
 ### Short Rest
 If you spend at least one consecutive hour resting in a reasonably safe location like a locked room or temporary camp, you gain the benefits of a Short Rest. A Long Rest that lasted more than one hour, but was interrupted before the required duration, may also grant the benefits of a Short Rest. A Short Rest grants the following benefits:

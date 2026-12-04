@@ -1,4 +1,4 @@
-**Classes:** [[Arcanist]], [[Assassin]], [[Hunter]], [[Swashbuckler]]
+**Classes:** [[Arcanist]], [[Assassin]], [[Deadeye]], [[Hunter]], [[Swashbuckler]]
 
 | Level    | Casting Time | Stats            | Range    |
 | -------- | ------------ | ---------------- | -------- |

@@ -4,6 +4,8 @@ Your speed with that movement type indicates the maximum distance you can move i
 
 You can always move a distance lesser than your speed if you choose to (for example, you can choose to step only 5 feet on your turn, despite having a walking speed of 20 feet). 
 
+If your Speed is halved, or a feature allows you to move half your Speed, round down to the nearest multiple of 5 feet.
+
 The movement types are as follows:
 
 **Walk (Legs).** You stride, run, hop or slither along a flat horizontal surface, or up an easily manageable slope. Additionally, you can vault a wall or mantle a ledge up to 5 feet tall by expending 5 feet of movement, provided your Arms are not [[Restrained]].
